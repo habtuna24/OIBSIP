@@ -1,0 +1,119 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #064e3b, #10b981);
+  color: #0f172a;
+}
+.app {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 1.75rem;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 20px 40px rgb(0 0 0 / 0.18);
+}
+h1 {
+  margin-bottom: 1.15rem;
+  font-size: 1.6rem;
+}
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+input {
+  flex: 1 1 200px;
+  min-width: 0;
+  font: inherit;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+}
+button {
+  font: inherit;
+  font-size: 0.9rem;
+  padding: 0.55rem 0.9rem;
+  border: 0;
+  border-radius: 8px;
+  background: #e2e8f0;
+  color: inherit;
+  cursor: pointer;
+  transition: filter 0.15s, transform 0.1s;
+}
+button:hover { filter: brightness(0.97); }
+button:active { transform: scale(0.97); }
+.primary, form button {
+  background: #047857;
+  color: #fff;
+}
+.danger {
+  background: #fee2e2;
+  color: #991b1b;
+}
+h2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 1.85rem 0 0.85rem;
+  font-size: 1.1rem;
+}
+.count {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #64748b;
+}
+ul { list-style: none; }
+li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.65rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  transition: border-color 0.15s;
+}
+li:hover { border-color: #cbd5e1; }
+.body {
+  flex: 1 1 220px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.body p { font-weight: 500; }
+.edit-field {
+  width: 100%;
+  font: inherit;
+  padding: 0.5rem 0.65rem;
+  border: 1px solid #94a3b8;
+  border-radius: 8px;
+}
+small {
+  display: block;
+  margin-top: 0.25rem;
+  color: #64748b;
+  font-size: 0.8rem;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+#done p {
+  text-decoration: line-through;
+  color: #64748b;
+  font-weight: 400;
+}
+.empty {
+  justify-content: center;
+  color: #64748b;
+  border-style: dashed;
+  background: #f8fafc;
+}
+input:focus, button:focus-visible, .edit-field:focus {
+  outline: 3px solid #10b981;
+  outline-offset: 2px;
+}

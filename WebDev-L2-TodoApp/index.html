@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>My Tasks</h1>
+    <form id="form">
+      <input id="input" type="text" placeholder="What needs doing?" aria-label="New task" maxlength="120" autocomplete="off">
+      <button type="submit">Add Task</button>
+    </form>
+
+    <section>
+      <h2>Pending <span id="pendingCount" class="count">0 pending</span></h2>
+      <ul id="pending"></ul>
+    </section>
+    <section>
+      <h2>Completed <span id="doneCount" class="count">0 completed</span></h2>
+      <ul id="done"></ul>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
