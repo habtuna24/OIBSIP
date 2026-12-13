@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" font-family="Segoe UI, Arial, sans-serif">
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#064e3b"/><stop offset="1" stop-color="#10b981"/></linearGradient></defs>
+<rect width="1200" height="320" rx="20" fill="url(#g)"/>
+<circle cx="1110" cy="30" r="150" fill="#fff" opacity=".07"/><circle cx="980" cy="330" r="110" fill="#fff" opacity=".07"/>
+<g transform="translate(80 80) scale(1.6)"><rect width="100" height="100" rx="24" fill="#fff" opacity=".16"/><path d="M22 32l8 8 14-16M22 66l8 8 14-16M56 34h24M56 68h24" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="290" y="160" fill="#fff" font-size="58" font-weight="700">To-Do App</text>
+<text x="292" y="212" fill="#fff" opacity=".85" font-size="28">Add, complete, edit and delete daily tasks</text>
+</svg>
