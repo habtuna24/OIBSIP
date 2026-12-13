@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Convert temperatures between Celsius, Fahrenheit and Kelvin with live validation.">
+  <title>Temperature Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="box">
+    <h1>Temperature Converter</h1>
+    <form id="form" novalidate>
+      <label for="value">Temperature</label>
+      <input id="value" type="text" inputmode="decimal" placeholder="e.g. 25" autocomplete="off">
+      <label for="unit">Unit of your value</label>
+      <select id="unit">
+        <option value="C">Celsius (°C)</option>
+        <option value="F">Fahrenheit (°F)</option>
+        <option value="K">Kelvin (K)</option>
+      </select>
+      <button type="submit">Convert</button>
+    </form>
+    <p id="error" class="error" role="alert"></p>
+    <ul id="result" class="result" aria-live="polite"></ul>
+    <p id="note" class="note" aria-live="polite"></p>
+    <details class="formulas">
+      <summary>Conversion formulas</summary>
+      <p>°F = °C × 9/5 + 32</p>
+      <p>K = °C + 273.15</p>
+      <p>°C = (°F − 32) × 5/9</p>
+    </details>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
