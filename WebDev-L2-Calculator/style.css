@@ -1,0 +1,72 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: minmax(0, 340px);
+  place-content: center;
+  padding: 1rem;
+  font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  background: #0f172a;
+}
+.calculator {
+  min-width: 0;
+  padding: 1.25rem;
+  border-radius: 20px;
+  background: #1e293b;
+  color: #f8fafc;
+  box-shadow: 0 25px 50px rgb(0 0 0 / 0.4);
+}
+h1 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #94a3b8;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+output {
+  display: block;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+.history {
+  min-height: 1.5rem;
+  margin-top: 1rem;
+  color: #94a3b8;
+  font-size: 0.95rem;
+}
+.display {
+  min-height: 3.5rem;
+  margin-bottom: 1.1rem;
+  font-size: 2.35rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+.keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.6rem;
+}
+button {
+  font: inherit;
+  font-size: 1.35rem;
+  padding: 1rem 0;
+  border: 0;
+  border-radius: 12px;
+  background: #334155;
+  color: inherit;
+  cursor: pointer;
+  transition: filter 0.15s, transform 0.1s;
+  user-select: none;
+}
+button:hover { filter: brightness(1.18); }
+button:active { transform: scale(0.96); }
+button:focus-visible { outline: 3px solid #38bdf8; outline-offset: 2px; }
+.wide { grid-column: span 2; }
+.fn { background: #475569; }
+.op { background: #2563eb; }
+.equals { background: #f97316; }
+
+@media (max-width: 380px) {
+  .display { font-size: 1.9rem; }
+  button { font-size: 1.2rem; padding: 0.85rem 0; }
+}
